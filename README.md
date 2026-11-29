@@ -1,62 +1,57 @@
-# Hi, I'm Samit 👋
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Samit Bhisikar</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=CS+%2F+AI-ML+Student;Hackathon+Builder+(SIH+2026);Open+to+Remote+SWE+Internships)](https://git.io/typing-svg)
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-CS/AI-ML student who builds real things under deadline pressure — fraud detection systems, blockchain marketplaces, dev tooling. Currently chasing remote SWE internships.
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
----
-
-## 🎯 What I'm doing right now
-
-- **KisaanQ** — an AI-driven farmer queue management & procurement prediction system, built for Smart India Hackathon (Dept. of Consumer Affairs, PS 26032).
-- **Zero Dependency 2026** — a 72-hour hackathon with a hard no-third-party-packages rule in Node.js. Building out `git-xray`, a git repository forensics tool, from scratch.
-
-I like hackathons specifically because they force you to ship something defensible in a short window — no hiding behind scope creep.
-
----
-
-## 🔧 Projects worth your time
-
-**pm-kusum-fraud-detector** — Detects early fraud and corruption patterns in India's PM-KUSUM solar subsidy program.
-**Citra-Chain** — A decentralized marketplace where farmers list produce on-chain, buyers pay directly with crypto wallets, and consumers verify authenticity via blockchain.
-**git-xray** — A git repository forensics tool that digs into commit history and repo structure to surface what's actually going on under the hood.
-**Savr — AI Finance Tracker** — An AI-based finance tracker for budgeting and daily spend.
-
-<p>
-<a href="https://github.com/Samit16/pm-kusum-fraud-detector"><img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Samit16&repo=pm-kusum-fraud-detector&theme=radical&hide_border=true" /></a>
-<a href="https://github.com/Samit16/Citra-Chain"><img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Samit16&repo=Citra-Chain&theme=radical&hide_border=true" /></a>
-<a href="https://github.com/Samit16/git-xray"><img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Samit16&repo=git-xray&theme=radical&hide_border=true" /></a>
-<a href="https://github.com/Samit16/Savr-AI-Finance-Tracker"><img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Samit16&repo=Savr-AI-Finance-Tracker&theme=radical&hide_border=true" /></a>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=samit16"><img src="https://www.gitskins.com/api/section/stats?username=samit16&theme=github-dark&mode=dark" alt="samit16's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=samit16&theme=nightowl&hide_border=true&cache_seconds=86400" alt="samit16's GitHub Streak" width="49%" />
 </p>
-
-*(More on my [pinned repos](https://github.com/Samit16?tab=repositories) — 36 repos and counting.)*
-
----
-
-## 🛠 Skills
-
-![Skills](https://skillicons.dev/icons?i=ts,js,py,java,c,html,css,mysql,firebase,vercel,vite)
-
-**Currently learning:** deeper AI/ML fundamentals, systems-level Node.js (thanks to the zero-dependency constraint)
-
----
-
-## 📊 GitHub Stats
-
-![Samit's GitHub stats](https://github-readme-stats.vercel.app/api?username=Samit16&show_icons=true&theme=radical&hide_border=true&count_private=true)
-![GitHub Streak](https://streak-stats.demolab.com/?user=Samit16&theme=radical&hide_border=true)
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Samit16&theme=radical&no-frame=true&row=1&column=6" />
+  <img src="https://www.gitskins.com/api/section/stack?username=samit16&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=samit16&theme=github-dark&mode=dark" alt="Samit Bhisikar's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=samit16&theme=github-dark&mode=dark" alt="samit16's Activity Graph" />
 </p>
 
----
-![snake gif](https://raw.githubusercontent.com/Samit16/Samit16/output/github-contribution-grid-snake-dark.svg)
+## 🛠️ Languages & Tools
 
-## 📫 Reach me
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-- Email: [samitbhisikar16@gmail.com](mailto:samitbhisikar16@gmail.com)
-- LinkedIn: *(add your real profile URL here — the badge on your current profile is broken and links nowhere)*
-- Instagram: [@samit_bhisikar27](https://instagram.com/samit_bhisikar27)
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-If you're hiring for a remote internship or SWE role and want to see how I think under a deadline, my hackathon repos are the fastest way to find out.
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=samit16&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=samit16&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=samit16&theme=github-dark&mode=dark" />
+</picture>
+
+<div align="center">
+  <!---->
+</div>
+
+<p align="center"><sub>Samit Bhisikar · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=samit16">GitSkins</a></sub></p>
